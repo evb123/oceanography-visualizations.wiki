@@ -17,11 +17,14 @@ Objective: use high resolution optical data collected on COMICS research cruise 
 ***
 # Methods
 
-## Calibrating data with sample measurements
-### Chlorophyll
+![chl-cal](https://github.com/evb123/oceanography-visualizations/blob/master/calibration_cropped.png?raw=true)
 
-## Separating optical spikes and baseline
-### slide
+**Figure I. Chlorophyll a calibration.** _Two Model II regressions were run to calibrate chlorophyll optical data to chlorophyll bottle data (collected on the CTD). (a) Corrected CTD chlorophyll data was calibrated with collocated ECO Triplet data. (b) This same equation was used to calibrate the ECO Triplet profiles from the RCF and collocated RBR chl data was calibrated. (c) An example of before and after calibrating chl values. Raw chl (orange; ‘before’), calibrated chl a (black; ‘after’), and the ECO Triplet data used to calibrate (blue) on one RCF cast._
+
+
+![seperating-spikes](https://github.com/evb123/oceanography-visualizations/blob/master/optical_spikes.PNG?raw=true)
+
+**Figure II. Separation of optical spikes from baseline.** _Baseline (red) is representative of background concentration of POC, while spikes (black) are representative of larger particles and aggregates. Baseline and spikes are separated using a running median.
 
 
 # Results
