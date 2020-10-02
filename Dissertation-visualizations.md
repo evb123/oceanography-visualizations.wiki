@@ -34,7 +34,7 @@ Objective: use high resolution optical data collected on COMICS research cruise 
 
 ![summary-variables](https://github.com/evb123/oceanography-visualizations/blob/master/summary_variables.png?raw=true)
 
-**Figure III**. _Summary diagram of the temporal evolution of salinity, temperature, POC concentration and chlorophyll a concentration in the upper 250 m at P3. P3A (earliest visit) is denoted with light blue, P3B with dark blue, and P3C (latest visit) in magenta. (a) Mean temperature profiles become warmer in the surface layer over time, developing a step-like profile by P3C. Winter Water (cold mass around 150 m) slightly shallows with time. (b) Mean salinity profiles increase slightly at approximately 150 m with time but stay relatively constant at the surface. (c) POC concentration decreases in the surface layer, with increased concentration at approximately 150 m visible during P3B. (d) Chl concentration decreases in the surface layer over time with slightly increased concentrations below the surface layer at P3B and P3C compared to P3A_
+**Figure III. Summary diagram of the temporal evolution of salinity, temperature, POC concentration and chlorophyll a concentration in the upper 250 m at P3.** _P3A (earliest visit) is denoted with light blue, P3B with dark blue, and P3C (latest visit) in magenta. (a) Mean temperature profiles become warmer in the surface layer over time, developing a step-like profile by P3C. Winter Water (cold mass around 150 m) slightly shallows with time. (b) Mean salinity profiles increase slightly at approximately 150 m with time but stay relatively constant at the surface. (c) POC concentration decreases in the surface layer, with increased concentration at approximately 150 m visible during P3B. (d) Chl concentration decreases in the surface layer over time with slightly increased concentrations below the surface layer at P3B and P3C compared to P3A_
 
 
 ***
@@ -44,6 +44,11 @@ Objective: use high resolution optical data collected on COMICS research cruise 
 
 ![depth-time-temperature](https://github.com/evb123/oceanography-visualizations/blob/master/temp.png?raw=true)
 
-**Figure IV**. _Oceanographic setting at P3 from November-December 2017. Over time, temperature increased in the surface layer (upper 50 m) while interior temperature and salinity stayed relatively constant. (a) A T-S diagram shows warming in the surface layer, and a cold and fresh Winter Water (WW) layer sitting beneath. (b) Temperature scattered over time (x-axis) and depth (y-axis). Here, a general warming pattern including thermal stratification in the surface layer is visible, with a cold WW layer located beneath (approximately 150 m). Coloured boxes show time periods associated with visits P3A, P3B and P3C._
+**Figure IV. Oceanographic setting at P3 from November-December 2017.** _Over time, temperature increased in the surface layer (upper 50 m) while interior temperature and salinity stayed relatively constant. (a) A T-S diagram shows warming in the surface layer, and a cold and fresh Winter Water (WW) layer sitting beneath. (b) Temperature scattered over time (x-axis) and depth (y-axis). Here, a general warming pattern including thermal stratification in the surface layer is visible, with a cold WW layer located beneath (approximately 150 m). Coloured boxes show time periods associated with visits P3A, P3B and P3C._
 
 ***
+## Attenuation of Optical Spike Frequency
+
+![spike-frequencies](https://github.com/evb123/oceanography-visualizations/blob/master/spike_frequ.PNG?raw=true)
+
+**Figure V. Comparison of spike frequency attenuation derived from different platforms and noise thresholds.** _Data combined across all visits to P3. (a) Spike frequency attenuation derived from platform-specific noise thresholds. Here, the b-value from the RCF is significantly higher than the b-value from the CTD. Binned spike frequencies from the RCF are overall slightly lower than those from the CTD for the same depth bin. (b) Spike frequency attenuation derived from equal noise thresholds. Although the b-value from the RCF was slightly higher, b-values from the RCF and the CTD were not significantly different (95% C.I.s do not overlap). Spike frequencies from the RCF are higher than the CTD at every depth bin in which the RCF collected data._
